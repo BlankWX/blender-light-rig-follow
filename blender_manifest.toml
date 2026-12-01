@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "light_rig_follow"
+version = "1.0.0"
+name = "灯光总控跟随镜头"
+tagline = "让整组角色灯光水平转向活动摄像机"
+maintainer = "BlankWX, Codex"
+type = "add-on"
+tags = ["Lighting", "Animation"]
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]
