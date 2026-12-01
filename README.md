@@ -2,7 +2,7 @@
 
 Blender 5.3 角色布光插件。相机绕到角色侧面时，插件会让灯光总控绕竖直 Z 轴转动，使整组灯光的正面朝向镜头。主光、辅光和轮廓光保留原有的相对位置、高度和俯仰。
 
-**[下载 v1.0.0 安装包](https://github.com/BlankWX/blender-light-rig-follow/releases/download/v1.0.0/light_rig_follow-1.0.0.zip)**
+**[下载 v1.0.0 安装包](https://github.com/BlankWX/blender-light-rig-follow/releases/download/v1.0.0/light_rig_follow-1.0.0.zip)** · [查看发布说明](https://github.com/BlankWX/blender-light-rig-follow/releases/tag/v1.0.0)
 
 ## 安装
 
